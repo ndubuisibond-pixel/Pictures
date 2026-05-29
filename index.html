@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LAWFUL VISUALS | Photography Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0f0f0f;
+            color: white;
+        }
+
+        /* NAV */
+        nav {
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+        }
+
+        nav h2 {
+            color: white;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+        }
+
+        nav ul li a:hover {
+            color: gold;
+        }
+
+        /* HERO */
+        header {
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.7)),
+                url('https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=1200&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            font-size: 4rem;
+            letter-spacing: 3px;
+        }
+
+        .logo {
+            margin-top: 40px;
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid gold;
+        }
+
+        header p {
+            margin-top: 10px;
+            color: #ddd;
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 80px 10%;
+            text-align: center;
+        }
+
+        h2 {
+            color: gold;
+            margin-bottom: 20px;
+        }
+
+        /* GALLERY GRID */
+        .gallery-scroll {
+            display: scroll;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+
+        .gallery-scroll img {
+            width: 60%;
+            height: 900px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .gallery-grid img:hover {
+            transform: scale(1.05);
+        }
+
+        /* CONTACT */
+        .contact p {
+            margin: 10px 0;
+            color: #ccc;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #111;
+            color: #777;
+        }
+
+        @media(max-width:768px) {
+            header h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav>
+        <h2>LAWFUL VISUALS</h2>
+        <ul>
+            <li><a href="#lifestyle">Lifestyle</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <header>
+        <h1>LAWFUL VISUALS</h1>
+
+        <!-- LOGO UNDER TITLE -->
+        <img class="logo" src="images/logo.jpg" alt="Logo">
+
+        <p>I specialize in portrait, event, and lifestyle photography,
+            creating visually compelling images that capture emotion, detail,
+            and authenticity in every shot.
+            I offer professional photography services that help preserve your special moments with clarity, creativity,
+            and style.
+            From events to portraits, I ensure every image reflects quality and meaning.</p>
+    </header>
+
+    <!-- GALLERY -->
+    <section id="lifestyle">
+        <h2>My Work</h2>
+
+        <div class="gallery-scroll">
+            <img src="images/photo1.jpg">
+            <img src="images/photo2.jpg">
+            <img src="images/photo3.jpg">
+            <img src="images/photo4.jpg">
+            <img src="images/photo5.jpg">
+            <img src="images/photo6.jpeg">
+            <img src="images/photo7.jpg">
+            <img src="images/photo8.jpg">
+            <img src="images/photo9.jpg">
+            <img src="images/photo10.jpeg">
+            <img src="images/photo11.jpeg">
+            <img src="images/photo12.jpeg">
+            <img src="images/photo13.jpeg">
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+        <h2>Contact</h2>
+
+        <p>Email: lawalajibola247@gmail.com</p>
+        <p>Instagram: @lawfulvisuals</p>
+        <p>Phone: +234 902 022 2543</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 LAWFUL VISUALS. All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>
